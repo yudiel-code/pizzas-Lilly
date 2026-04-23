@@ -1,0 +1,916 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#0E0F10" />
+
+  <!-- ===== EDITA AQUÍ: TÍTULO, DESCRIPCIÓN Y DATOS SEO ===== -->
+  <title>Pizzas Lilly · Pizzería con reparto a domicilio</title>
+  <meta
+    name="description"
+    content="Pizzas Lilly es una pizzería con reparto a domicilio. Pizzas recién hechas, atención cercana y entrega rápida en tu zona. Pide por WhatsApp o llamada."
+  />
+  <meta name="author" content="Pizzas Lilly" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- Open Graph / Redes sociales -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Pizzas Lilly · Pizzería con reparto a domicilio" />
+  <meta property="og:description" content="Pizzas recién hechas, atención cercana y entrega rápida. Pide por WhatsApp o llamada." />
+  <meta property="og:locale" content="es_ES" />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="assets/icons/favicon.png" />
+
+  <!-- Tipografías -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;500;600;700&family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Estilos -->
+  <link rel="stylesheet" href="css/styles.css" />
+
+  <!-- Schema.org · datos de negocio local (edita para tu caso real) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "Pizzas Lilly",
+    "description": "Pizzería con servicio a domicilio.",
+    "telephone": "+34 630 41 78 57",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Calle Palma de Mallorca, 6",
+      "addressLocality": "Arrecife",
+      "postalCode": "35500",
+      "addressCountry": "ES"
+    },
+    "openingHours": "Mo-Sa 09:00-20:00"
+  }
+  </script>
+</head>
+<body>
+  <!-- ============================================ -->
+  <!-- HEADER / NAVEGACIÓN                          -->
+  <!-- ============================================ -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-shell">
+      <a href="#inicio" class="brand" aria-label="Ir al inicio">
+        <span class="brand-mark" aria-hidden="true">
+          <img src="assets/icons/favicon.png" alt="Pizzas Lilly" style="width:100%;height:100%;object-fit:cover;border-radius:50%;" />
+        </span>
+        <span class="brand-text">
+          <strong>Pizzas Lilly</strong>
+          <small>Pizzería · reparto a domicilio</small>
+        </span>
+      </a>
+
+      <button
+        class="nav-toggle"
+        id="navToggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="siteNav"
+        aria-label="Abrir menú"
+      >
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="site-nav" id="siteNav" aria-label="Principal">
+        <a href="#inicio">Inicio</a>
+        <a href="#propuesta">Propuesta</a>
+        <a href="#servicios">Carta</a>
+        <a href="#reparto">Reparto</a>
+        <a href="#galeria">Galería</a>
+        <a href="#contacto">Contacto</a>
+
+        <div class="nav-cta-mobile">
+          <a class="btn btn-primary btn-full" href="https://wa.me/34630417857" target="_blank" rel="noopener">
+            Pedir por WhatsApp
+          </a>
+        </div>
+      </nav>
+
+      <a class="btn btn-primary btn-compact header-cta" href="https://wa.me/34630417857" target="_blank" rel="noopener">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M20.52 3.449C18.24 1.245 15.24 0 12.045 0 5.463 0 .103 5.334.1 11.893c0 2.096.546 4.142 1.588 5.945L0 24l6.335-1.652a12.062 12.062 0 005.71 1.447h.006c6.583 0 11.946-5.336 11.946-11.896 0-3.18-1.24-6.17-3.477-8.45zM12.05 21.785h-.004a9.87 9.87 0 01-5.03-1.375l-.36-.214-3.741.976.998-3.648-.235-.375a9.844 9.844 0 01-1.513-5.26c.002-5.45 4.456-9.888 9.892-9.888 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.894 6.994c-.003 5.451-4.457 9.892-9.89 9.892zm5.43-7.403c-.3-.149-1.76-.868-2.032-.967-.272-.099-.47-.148-.669.15-.198.298-.768.967-.94 1.166-.174.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.298-.018-.459.13-.606.133-.133.298-.347.446-.52.149-.174.198-.298.297-.497.1-.2.05-.372-.025-.52-.075-.15-.668-1.612-.916-2.206-.24-.58-.486-.501-.668-.51-.172-.009-.371-.011-.57-.011-.198 0-.52.074-.792.372-.273.298-1.04 1.017-1.04 2.479 0 1.461 1.065 2.873 1.213 3.072.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/>
+        </svg>
+        <span>WhatsApp</span>
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section id="inicio" class="hero">
+      <div class="hero-backdrop" aria-hidden="true">
+        <div class="hero-grain"></div>
+        <div class="hero-orb hero-orb-a"></div>
+        <div class="hero-orb hero-orb-b"></div>
+      </div>
+
+      <div class="container hero-shell">
+        <div class="hero-copy reveal">
+          <span class="eyebrow">
+            <span class="eyebrow-dot"></span>
+            Disponible hoy · reparto en tu zona
+          </span>
+
+          <h1 class="display">
+            Servicio local,<br />
+            atención de verdad <em>y reparto&nbsp;en casa.</em>
+          </h1>
+
+          <p class="hero-lead">
+            En Pizzas Lilly preparamos cada pedido al momento para que recibas pizzas recién hechas,
+            bien resueltas y sin complicaciones, tanto en local como a domicilio.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="https://wa.me/34630417857" target="_blank" rel="noopener">
+              Pedir ahora
+              <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true">
+                <path d="M1 7H13M13 7L7.5 1.5M13 7L7.5 12.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+            <a class="btn btn-ghost" href="tel:+34630417857">
+              Llamar al local
+            </a>
+          </div>
+
+          <div class="hero-trust">
+            <div class="trust-item">
+              <strong>+10 años</strong>
+              <span>De trayectoria</span>
+            </div>
+            <div class="trust-divider" aria-hidden="true"></div>
+            <div class="trust-item">
+              <strong>4.9 ★</strong>
+              <span>Opiniones reales</span>
+            </div>
+            <div class="trust-divider" aria-hidden="true"></div>
+            <div class="trust-item">
+              <strong>&lt; 45 min</strong>
+              <span>Entrega media</span>
+            </div>
+          </div>
+        </div>
+
+        <aside class="hero-visual reveal" aria-hidden="true">
+          <div class="hero-card">
+            <div class="hero-card-image">
+              <div class="hero-badge">
+                <span class="pulse"></span>
+                Abierto ahora
+              </div>
+              <div class="hero-placeholder">
+                <svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice">
+                  <defs>
+                    <linearGradient id="heroGrad" x1="0" y1="0" x2="1" y2="1">
+                      <stop offset="0%" stop-color="#2A2A2B"/>
+                      <stop offset="100%" stop-color="#0E0F10"/>
+                    </linearGradient>
+                    <radialGradient id="heroSpot" cx="30%" cy="30%" r="50%">
+                      <stop offset="0%" stop-color="#C9A666" stop-opacity="0.35"/>
+                      <stop offset="100%" stop-color="#C9A666" stop-opacity="0"/>
+                    </radialGradient>
+                  </defs>
+                  <rect width="400" height="500" fill="url(#heroGrad)"/>
+                  <rect width="400" height="500" fill="url(#heroSpot)"/>
+                  <circle cx="300" cy="120" r="70" stroke="#C9A666" stroke-width="0.8" fill="none" opacity="0.4"/>
+                  <circle cx="300" cy="120" r="110" stroke="#C9A666" stroke-width="0.5" fill="none" opacity="0.25"/>
+                  <circle cx="300" cy="120" r="150" stroke="#C9A666" stroke-width="0.3" fill="none" opacity="0.15"/>
+                  <path d="M50 400 L 150 330 L 250 380 L 350 300" stroke="#C9A666" stroke-width="1.5" fill="none" opacity="0.5" stroke-linecap="round"/>
+                </svg>
+              </div>
+            </div>
+
+            <div class="hero-card-info">
+              <div>
+                <p class="kicker">Pedido medio</p>
+                <strong>30 – 45 min</strong>
+              </div>
+              <div class="hero-card-divider" aria-hidden="true"></div>
+              <div>
+                <p class="kicker">Cobertura</p>
+                <strong>Ciudad + cercanías</strong>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-floater">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M20 7L9 18l-5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            Reparto verificado
+          </div>
+        </aside>
+      </div>
+
+      <div class="marquee" aria-hidden="true">
+        <div class="marquee-track">
+          <span>Atención cercana</span><span>·</span>
+          <span>Calidad real</span><span>·</span>
+          <span>Entrega rápida</span><span>·</span>
+          <span>Pago seguro</span><span>·</span>
+          <span>Pedido fácil</span><span>·</span>
+          <span>Pizzas Lilly</span><span>·</span>
+          <span>Atención cercana</span><span>·</span>
+          <span>Calidad real</span><span>·</span>
+          <span>Entrega rápida</span><span>·</span>
+          <span>Pago seguro</span><span>·</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROPUESTA -->
+    <section id="propuesta" class="section">
+      <div class="container">
+        <header class="section-head reveal">
+          <span class="section-kicker">Propuesta</span>
+          <h2 class="display-2">Un negocio local pensado<br />para que todo sea sencillo.</h2>
+          <p class="section-lead">
+            Cuatro pilares que sostienen cada decisión: qué hacemos, cómo lo hacemos
+            y cómo llega hasta ti.
+          </p>
+        </header>
+
+        <div class="value-grid">
+          <article class="value-card reveal">
+            <div class="value-number">01</div>
+            <div class="value-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none">
+                <path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <h3>Calidad que se nota</h3>
+            <p>Seleccionamos, preparamos y revisamos cada pedido como si fuera para alguien cercano. Sin atajos.</p>
+          </article>
+
+          <article class="value-card reveal">
+            <div class="value-number">02</div>
+            <div class="value-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none">
+                <path d="M12 21a9 9 0 100-18 9 9 0 000 18z" stroke="currentColor" stroke-width="1.5"/>
+                <path d="M12 7v5l3 2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3>Entrega a tiempo</h3>
+            <p>Rutas cortas, horarios claros y comunicación constante. Sabrás cuándo sale tu pedido y cuándo llega.</p>
+          </article>
+
+          <article class="value-card reveal">
+            <div class="value-number">03</div>
+            <div class="value-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none">
+                <path d="M21 11.5a8.38 8.38 0 01-.9 3.8 8.5 8.5 0 01-7.6 4.7 8.38 8.38 0 01-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 01-.9-3.8 8.5 8.5 0 014.7-7.6 8.38 8.38 0 013.8-.9h.5a8.48 8.48 0 018 8v.5z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <h3>Trato directo</h3>
+            <p>Hablas con el negocio, no con un bot. Pides por WhatsApp o por teléfono y resolvemos en minutos.</p>
+          </article>
+
+          <article class="value-card reveal">
+            <div class="value-number">04</div>
+            <div class="value-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none">
+                <path d="M20 7l-8-4-8 4v10l8 4 8-4V7z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+                <path d="M4 7l8 4m0 0l8-4m-8 4v10" stroke="currentColor" stroke-width="1.5"/>
+              </svg>
+            </div>
+            <h3>Reparto propio</h3>
+            <p>Controlamos la entrega de principio a fin. Nada se pierde entre intermediarios: todo depende de nosotros.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CARTA -->
+    <section id="servicios" class="section section-dark section-menu">
+      <div class="container">
+        <header class="section-head section-head-split reveal">
+          <div>
+            <span class="section-kicker section-kicker-light">Carta</span>
+            <h2 class="display-2">Nuestra carta, corta y clara.</h2>
+          </div>
+          <p class="section-lead section-lead-light">
+            Aquí no hay suscripciones ni bloques raros. Solo una carta sencilla, bien presentada y fácil de pedir por WhatsApp o llamada.
+          </p>
+        </header>
+
+        <div class="menu-shell">
+          <article class="menu-board reveal">
+            <div class="menu-board-top">
+              <div>
+                <span class="menu-badge">Pizzas</span>
+                <h3>Pizzas Lilly</h3>
+                <p>Hechas en casa, con ingredientes frescos y pensadas para pedir rápido y sin complicaciones.</p>
+              </div>
+              <a class="btn btn-light btn-compact" href="https://wa.me/34630417857" target="_blank" rel="noopener">
+                Pedir ahora
+              </a>
+            </div>
+
+            <ul class="menu-list" aria-label="Carta de pizzas">
+              <li class="menu-row"><span>Queso</span><strong>6€</strong></li>
+              <li class="menu-row"><span>Jamón y queso</span><strong>7€</strong></li>
+              <li class="menu-row menu-row-wide"><span>Queso, bacon y pollo barbacoa</span><strong>9€</strong></li>
+              <li class="menu-row"><span>Verduras</span><strong>7€</strong></li>
+              <li class="menu-row"><span>Pepperoni</span><strong>8€</strong></li>
+              <li class="menu-row"><span>Gambas</span><strong>8€</strong></li>
+              <li class="menu-row"><span>Atún y cebolla</span><strong>8€</strong></li>
+              <li class="menu-row"><span>Chorizo</span><strong>7€</strong></li>
+            </ul>
+
+            <div class="menu-board-foot">
+              <p>Si quieres confirmar ingredientes, disponibilidad o hacer el pedido al momento, escríbenos y te respondemos directo.</p>
+            </div>
+          </article>
+
+          <aside class="drinks-card reveal">
+            <span class="menu-badge menu-badge-soft">Preparado</span>
+            <h3>Batidos</h3>
+            <p>Este apartado ya queda creado para añadir sabores y precios reales cuando tú quieras activarlo.</p>
+
+            <div class="drinks-placeholder" aria-label="Apartado de batidos listo para completar">
+              <div class="drinks-row">
+                <span>Batidos clásicos</span>
+                <em>Próximamente</em>
+              </div>
+              <div class="drinks-row">
+                <span>Batidos especiales</span>
+                <em>Próximamente</em>
+              </div>
+              <div class="drinks-row">
+                <span>Sabores del día</span>
+                <em>Próximamente</em>
+              </div>
+            </div>
+
+            <a class="btn btn-outline btn-full" href="https://wa.me/34630417857" target="_blank" rel="noopener">
+              Consultar por WhatsApp
+            </a>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- REPARTO -->
+    <section id="reparto" class="section section-delivery">
+      <div class="container">
+        <header class="section-head reveal">
+          <span class="section-kicker">Reparto a domicilio</span>
+          <h2 class="display-2">Lo llevamos donde estés.</h2>
+          <p class="section-lead">
+            Cobertura clara, condiciones transparentes y un proceso que cabe en un WhatsApp.
+          </p>
+        </header>
+
+        <div class="delivery-grid">
+          <article class="delivery-feature delivery-feature-wide reveal">
+            <div class="delivery-feature-head">
+              <div class="delivery-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <path d="M12 21s-8-7.58-8-13a8 8 0 1116 0c0 5.42-8 13-8 13z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+                  <circle cx="12" cy="8" r="2.5" stroke="currentColor" stroke-width="1.5"/>
+                </svg>
+              </div>
+              <h3>Zonas de cobertura</h3>
+            </div>
+            <p>Trabajamos toda la ciudad y las áreas cercanas. Si tu dirección queda fuera, pregúntanos: muchas veces podemos adaptarlo.</p>
+            <ul class="delivery-zones">
+              <li><span>Zona Centro</span><span class="zone-badge">Gratis</span></li>
+              <li><span>Zona Norte</span><span class="zone-badge">1,50 €</span></li>
+              <li><span>Zona Sur</span><span class="zone-badge">2,00 €</span></li>
+              <li><span>Cercanías</span><span class="zone-badge">Desde 3 €</span></li>
+            </ul>
+          </article>
+
+          <article class="delivery-feature reveal">
+            <div class="delivery-feature-head">
+              <div class="delivery-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.5"/>
+                  <path d="M12 7v5l3 2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                </svg>
+              </div>
+              <h3>Horario de reparto</h3>
+            </div>
+            <div class="schedule">
+              <div><span>L – V</span><strong>09:00 – 20:00</strong></div>
+              <div><span>Sábado</span><strong>10:00 – 18:00</strong></div>
+              <div class="schedule-off"><span>Domingo</span><strong>Cerrado</strong></div>
+            </div>
+          </article>
+
+          <article class="delivery-feature reveal">
+            <div class="delivery-feature-head">
+              <div class="delivery-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+                </svg>
+              </div>
+              <h3>Tiempos orientativos</h3>
+            </div>
+            <div class="times">
+              <div class="times-item"><strong>30 min</strong><span>Zona centro</span></div>
+              <div class="times-item"><strong>45 min</strong><span>Zona amplia</span></div>
+              <div class="times-item"><strong>60 min</strong><span>Cercanías</span></div>
+            </div>
+          </article>
+
+          <article class="delivery-feature reveal">
+            <div class="delivery-feature-head">
+              <div class="delivery-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <path d="M9 12l2 2 4-4M12 3a9 9 0 100 18 9 9 0 000-18z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </div>
+              <h3>Condiciones</h3>
+            </div>
+            <ul class="delivery-conditions">
+              <li>Pedido mínimo 10 €</li>
+              <li>Pago en efectivo, tarjeta o Bizum</li>
+              <li>Aviso por WhatsApp al salir el pedido</li>
+              <li>Posibilidad de programar entrega</li>
+            </ul>
+          </article>
+        </div>
+
+        <div class="delivery-process reveal">
+          <div class="delivery-process-head">
+            <span class="section-kicker">Cómo pedir</span>
+            <h3>Tres pasos, sin fricción.</h3>
+          </div>
+          <div class="steps">
+            <article class="step">
+              <span class="step-num">01</span>
+              <h4>Escríbenos o llama</h4>
+              <p>Cuéntanos qué quieres, tu dirección y la hora a la que te viene bien.</p>
+            </article>
+            <article class="step">
+              <span class="step-num">02</span>
+              <h4>Confirmamos total</h4>
+              <p>Te pasamos el total y el tiempo estimado. Tú solo confirmas.</p>
+            </article>
+            <article class="step">
+              <span class="step-num">03</span>
+              <h4>Lo llevamos</h4>
+              <p>Te avisamos al salir. Llega a tu puerta en el tiempo pactado.</p>
+            </article>
+          </div>
+
+          <div class="delivery-cta">
+            <a class="btn btn-primary" href="https://wa.me/34630417857" target="_blank" rel="noopener">
+              Pedir por WhatsApp
+            </a>
+            <a class="btn btn-outline" href="tel:+34630417857">
+              Llamar · 630 41 78 57
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALERÍA -->
+    <section id="galeria" class="section">
+      <div class="container">
+        <header class="section-head reveal">
+          <span class="section-kicker">Galería</span>
+          <h2 class="display-2">Así es por dentro.</h2>
+          <p class="section-lead">
+            Un vistazo al día a día del negocio. Reemplaza estas imágenes por las tuyas sin tocar la estructura.
+          </p>
+        </header>
+
+        <div class="gallery reveal">
+          <button class="gallery-item gallery-item-tall" type="button" data-index="0" aria-label="Ver imagen 1">
+            <div class="gallery-placeholder" data-pattern="a" style="background-image:url('assets/gallery/foto-1.jpg');background-size:cover;background-position:center;"></div>
+            <span class="gallery-caption">Detalle 01</span>
+          </button>
+          <button class="gallery-item" type="button" data-index="1" aria-label="Ver imagen 2">
+            <div class="gallery-placeholder" data-pattern="b" style="background-image:url('assets/gallery/foto-2.jpg');background-size:cover;background-position:center;"></div>
+            <span class="gallery-caption">Detalle 02</span>
+          </button>
+          <button class="gallery-item" type="button" data-index="2" aria-label="Ver imagen 3">
+            <div class="gallery-placeholder" data-pattern="c" style="background-image:url('assets/gallery/foto-3.jpg');background-size:cover;background-position:center;"></div>
+            <span class="gallery-caption">Detalle 03</span>
+          </button>
+          <button class="gallery-item gallery-item-wide" type="button" data-index="3" aria-label="Ver imagen 4">
+            <div class="gallery-placeholder" data-pattern="d" style="background-image:url('assets/gallery/foto-4.jpg');background-size:cover;background-position:center;"></div>
+            <span class="gallery-caption">Detalle 04</span>
+          </button>
+          <button class="gallery-item" type="button" data-index="4" aria-label="Ver imagen 5">
+            <div class="gallery-placeholder" data-pattern="e" style="background-image:url('assets/gallery/foto-5.jpg');background-size:cover;background-position:center;"></div>
+            <span class="gallery-caption">Detalle 05</span>
+          </button>
+          <button class="gallery-item gallery-item-tall" type="button" data-index="5" aria-label="Ver imagen 6">
+            <div class="gallery-placeholder" data-pattern="f" style="background-image:url('assets/gallery/foto-6.jpg');background-size:cover;background-position:center;"></div>
+            <span class="gallery-caption">Detalle 06</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Vista ampliada">
+        <button class="lightbox-close" id="lightboxClose" type="button" aria-label="Cerrar">
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+            <path d="M5 5l10 10M15 5L5 15" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+          </svg>
+        </button>
+        <button class="lightbox-nav lightbox-prev" id="lightboxPrev" type="button" aria-label="Anterior">
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+            <path d="M12.5 15L7.5 10l5-5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button>
+        <button class="lightbox-nav lightbox-next" id="lightboxNext" type="button" aria-label="Siguiente">
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+            <path d="M7.5 5l5 5-5 5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button>
+        <div class="lightbox-content" id="lightboxContent"></div>
+      </div>
+    </section>
+
+    <!-- VIDEO -->
+    <section class="section section-video">
+      <div class="container">
+        <div class="video-wrap reveal">
+          <div class="video-copy">
+            <span class="section-kicker">Conócenos</span>
+            <h2 class="display-2">Un minuto dentro del&nbsp;negocio.</h2>
+            <p>Sustituye este vídeo por el tuyo cuando quieras. El bloque está preparado para reproducirse sin fricción.</p>
+            <a class="link-arrow link-arrow-lg" href="#contacto">
+              Ver más
+              <svg width="14" height="14" viewBox="0 0 12 12" fill="none" aria-hidden="true">
+                <path d="M1 6h10M11 6L7 2m4 4l-4 4" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+          </div>
+
+          <figure class="video-frame">
+            <video
+              src="assets/video/pizzas-lilly.mp4"
+              autoplay
+              muted
+              loop
+              playsinline
+              preload="metadata"
+              aria-label="Vídeo de presentación de Pizzas Lilly"
+              style="width:100%;height:100%;object-fit:contain;display:block;background:#0E0F10;"
+            ></video>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIOS -->
+    <section class="section section-soft">
+      <div class="container">
+        <header class="section-head reveal">
+          <span class="section-kicker">Testimonios</span>
+          <h2 class="display-2">Clientes reales, opiniones reales.</h2>
+        </header>
+
+        <div class="testimonials">
+          <article class="testimonial reveal">
+            <div class="testimonial-stars" aria-label="5 de 5">★★★★★</div>
+            <blockquote>
+              "Trato cercano y entregas puntuales. Desde que les conozco no he vuelto a llamar a otro sitio para pedir a casa."
+            </blockquote>
+            <footer>
+              <strong>María G.</strong>
+              <span>Cliente habitual</span>
+            </footer>
+          </article>
+
+          <article class="testimonial reveal">
+            <div class="testimonial-stars" aria-label="5 de 5">★★★★★</div>
+            <blockquote>
+              "Muy profesionales. Todo llega en perfecto estado, en el tiempo que te dicen y con un detalle que se agradece."
+            </blockquote>
+            <footer>
+              <strong>Jorge R.</strong>
+              <span>Cliente verificado</span>
+            </footer>
+          </article>
+
+          <article class="testimonial reveal">
+            <div class="testimonial-stars" aria-label="5 de 5">★★★★★</div>
+            <blockquote>
+              "Negocio de barrio de los de antes, pero con una web y un WhatsApp que funcionan de maravilla. Recomendable."
+            </blockquote>
+            <footer>
+              <strong>Laura P.</strong>
+              <span>Reseña Google</span>
+            </footer>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- UBICACIÓN -->
+    <section class="section">
+      <div class="container">
+        <header class="section-head reveal">
+          <span class="section-kicker">Ubicación</span>
+          <h2 class="display-2">Estamos cerca de ti.</h2>
+          <p class="section-lead">
+            Abre la ruta, ven al local o pide directamente desde casa.
+          </p>
+        </header>
+
+        <div class="location-shell reveal">
+          <div class="location-map">
+            <iframe
+              src="https://www.google.com/maps?q=Calle+Palma+de+Mallorca+6,+Arrecife,+Lanzarote,+35500&z=17&output=embed"
+              title="Mapa del local"
+              loading="lazy"
+              allowfullscreen
+              referrerpolicy="no-referrer-when-downgrade"
+            ></iframe>
+          </div>
+
+          <aside class="location-info">
+            <h3>Cómo encontrarnos</h3>
+            <ul class="location-meta">
+              <li>
+                <span class="meta-label">Dirección</span>
+                <span class="meta-value">Calle Palma de Mallorca, 6<br />35500 · Arrecife, Lanzarote</span>
+              </li>
+              <li>
+                <span class="meta-label">Horario</span>
+                <span class="meta-value">Lun – Vie · 09:00 – 20:00<br />Sábado · 10:00 – 18:00</span>
+              </li>
+              <li>
+                <span class="meta-label">Aparcamiento</span>
+                <span class="meta-value">Zona azul a pocos metros</span>
+              </li>
+            </ul>
+            <a class="btn btn-outline btn-full" href="https://www.google.com/maps/search/?api=1&query=Calle+Palma+de+Mallorca+6,+Arrecife,+Lanzarote,+35500" target="_blank" rel="noopener">
+              Cómo llegar
+            </a>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section section-soft">
+      <div class="container faq-shell">
+        <header class="section-head reveal">
+          <span class="section-kicker">Preguntas frecuentes</span>
+          <h2 class="display-2">Lo que sueles preguntar.</h2>
+        </header>
+
+        <div class="faq reveal">
+          <details class="faq-item">
+            <summary>
+              <span>¿A qué zonas hacéis reparto?</span>
+              <span class="faq-plus" aria-hidden="true"></span>
+            </summary>
+            <div class="faq-answer">
+              <p>Cubrimos la ciudad y las áreas cercanas. Si tu dirección queda fuera, escríbenos: muchas veces podemos adaptarlo o proponerte una alternativa.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span>¿Cuánto tarda el pedido en llegar?</span>
+              <span class="faq-plus" aria-hidden="true"></span>
+            </summary>
+            <div class="faq-answer">
+              <p>Entre 30 y 60 minutos según zona y volumen. Al confirmar te damos un tiempo orientativo y te avisamos cuando sale de nuestro local.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span>¿Qué formas de pago aceptáis?</span>
+              <span class="faq-plus" aria-hidden="true"></span>
+            </summary>
+            <div class="faq-answer">
+              <p>Efectivo, tarjeta y Bizum. Si necesitas factura, indícanos los datos al hacer el pedido y la recibirás por correo.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span>¿Hay un pedido mínimo?</span>
+              <span class="faq-plus" aria-hidden="true"></span>
+            </summary>
+            <div class="faq-answer">
+              <p>Sí, el pedido mínimo es de 10 €. Por debajo de esa cantidad no podemos cubrir el reparto, pero siempre puedes pasar por el local.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span>¿Puedo programar un pedido para más tarde?</span>
+              <span class="faq-plus" aria-hidden="true"></span>
+            </summary>
+            <div class="faq-answer">
+              <p>Sí, solo tienes que indicarnos la hora a la que te viene bien. Si es para un evento o con detalles concretos, mejor llámanos.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span>¿Cómo os contacto fuera del horario?</span>
+              <span class="faq-plus" aria-hidden="true"></span>
+            </summary>
+            <div class="faq-answer">
+              <p>Puedes dejarnos mensaje por WhatsApp o usar el formulario de contacto. Te respondemos en cuanto abrimos al día siguiente.</p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACTO -->
+    <section id="contacto" class="section section-contact">
+      <div class="container">
+        <div class="contact-grid reveal">
+          <div class="contact-copy">
+            <span class="section-kicker">Contacto directo</span>
+            <h2 class="display-2">Resolvemos tu pedido<br />en minutos.</h2>
+            <p class="section-lead">
+              WhatsApp, teléfono o formulario. La vía más rápida suele ser el WhatsApp.
+            </p>
+
+            <div class="contact-channels">
+              <a class="contact-channel" href="https://wa.me/34630417857" target="_blank" rel="noopener">
+                <div class="contact-channel-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M20.52 3.449C18.24 1.245 15.24 0 12.045 0 5.463 0 .103 5.334.1 11.893c0 2.096.546 4.142 1.588 5.945L0 24l6.335-1.652a12.062 12.062 0 005.71 1.447h.006c6.583 0 11.946-5.336 11.946-11.896 0-3.18-1.24-6.17-3.477-8.45z"/>
+                  </svg>
+                </div>
+                <div>
+                  <strong>WhatsApp</strong>
+                  <span>600 000 000 · respuesta inmediata</span>
+                </div>
+                <svg class="contact-channel-arrow" width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true">
+                  <path d="M1 6h10M11 6L7 2m4 4l-4 4" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </a>
+
+              <a class="contact-channel" href="tel:+34630417857">
+                <div class="contact-channel-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none">
+                    <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.13.96.37 1.9.72 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.91.35 1.85.59 2.81.72A2 2 0 0122 16.92z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+                  </svg>
+                </div>
+                <div>
+                  <strong>Teléfono</strong>
+                  <span>630 41 78 57 · horario comercial</span>
+                </div>
+                <svg class="contact-channel-arrow" width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true">
+                  <path d="M1 6h10M11 6L7 2m4 4l-4 4" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </a>
+
+              <a class="contact-channel" href="mailto:hola@tunegocio.com">
+                <div class="contact-channel-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none">
+                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" stroke="currentColor" stroke-width="1.5"/>
+                    <path d="M22 6l-10 7L2 6" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+                  </svg>
+                </div>
+                <div>
+                  <strong>Email</strong>
+                  <span>hola@tunegocio.com</span>
+                </div>
+                <svg class="contact-channel-arrow" width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true">
+                  <path d="M1 6h10M11 6L7 2m4 4l-4 4" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </a>
+            </div>
+
+            <div class="social-row">
+              <span>Síguenos</span>
+              <div class="social-icons">
+                <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" width="18" height="18"><rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="1.5"/><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.5"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a>
+                <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="none" width="18" height="18"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3V2z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg></a>
+                <a href="#" aria-label="TikTok"><svg viewBox="0 0 24 24" fill="none" width="18" height="18"><path d="M16 2v4a4 4 0 004 4v4a8 8 0 01-4-1v7a6 6 0 11-6-6h1v4h-1a2 2 0 102 2V2h4z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg></a>
+              </div>
+            </div>
+          </div>
+
+          <form class="contact-form" id="contactForm" novalidate>
+            <h3>Escríbenos</h3>
+            <p class="form-lead">Te respondemos en menos de 2 horas en horario comercial.</p>
+
+            <div class="form-row">
+              <label>
+                <span>Nombre</span>
+                <input type="text" name="name" required autocomplete="name" placeholder="Tu nombre" />
+              </label>
+            </div>
+
+            <div class="form-row form-row-split">
+              <label>
+                <span>Teléfono</span>
+                <input type="tel" name="phone" required autocomplete="tel" placeholder="630 41 78 57" />
+              </label>
+              <label>
+                <span>Email</span>
+                <input type="email" name="email" autocomplete="email" placeholder="tu@email.com" />
+              </label>
+            </div>
+
+            <div class="form-row">
+              <label>
+                <span>¿En qué podemos ayudarte?</span>
+                <textarea name="message" rows="4" required placeholder="Cuéntanos brevemente qué necesitas..."></textarea>
+              </label>
+            </div>
+
+            <label class="form-check">
+              <input type="checkbox" required />
+              <span>He leído y acepto la política de privacidad.</span>
+            </label>
+
+            <button type="submit" class="btn btn-primary btn-full">
+              Enviar mensaje
+            </button>
+
+            <p class="form-hint" id="formHint" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#inicio" class="brand brand-footer">
+          <span class="brand-mark" aria-hidden="true">
+            <img src="assets/icons/favicon.png" alt="Pizzas Lilly" style="width:100%;height:100%;object-fit:cover;border-radius:50%;" />
+          </span>
+          <span class="brand-text">
+            <strong>Pizzas Lilly</strong>
+            <small>Pizzería · reparto a domicilio</small>
+          </span>
+        </a>
+        <p class="footer-text">
+          Pizzas recién hechas, atención cercana y reparto rápido. Pide por WhatsApp o llamada y te lo ponemos fácil.
+        </p>
+      </div>
+
+      <div>
+        <h4>Navegación</h4>
+        <ul>
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#propuesta">Propuesta</a></li>
+          <li><a href="#servicios">Carta</a></li>
+          <li><a href="#reparto">Reparto</a></li>
+          <li><a href="#galeria">Galería</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Contacto</h4>
+        <ul class="footer-contact">
+          <li><a href="tel:+34630417857">630 41 78 57</a></li>
+          <li><a href="https://wa.me/34630417857" target="_blank" rel="noopener">WhatsApp</a></li>
+          <li><a href="mailto:hola@tunegocio.com">hola@tunegocio.com</a></li>
+          <li>Calle Palma de Mallorca, 6<br />35500 · Arrecife, Lanzarote</li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Horario</h4>
+        <ul class="footer-schedule">
+          <li><span>L – V</span><strong>09:00 – 20:00</strong></li>
+          <li><span>Sábado</span><strong>10:00 – 18:00</strong></li>
+          <li><span>Domingo</span><strong>Cerrado</strong></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>© <span id="currentYear"></span> Pizzas Lilly · Todos los derechos reservados</p>
+      <div class="footer-legal">
+        <a href="#">Aviso legal</a>
+        <a href="#">Privacidad</a>
+        <a href="#">Cookies</a>
+      </div>
+    </div>
+  </footer>
+
+  <a class="whatsapp-float" href="https://wa.me/34630417857" target="_blank" rel="noopener" aria-label="Contactar por WhatsApp">
+    <svg viewBox="0 0 24 24" fill="currentColor" width="26" height="26" aria-hidden="true">
+      <path d="M20.52 3.449C18.24 1.245 15.24 0 12.045 0 5.463 0 .103 5.334.1 11.893c0 2.096.546 4.142 1.588 5.945L0 24l6.335-1.652a12.062 12.062 0 005.71 1.447h.006c6.583 0 11.946-5.336 11.946-11.896 0-3.18-1.24-6.17-3.477-8.45zM12.05 21.785h-.004a9.87 9.87 0 01-5.03-1.375l-.36-.214-3.741.976.998-3.648-.235-.375a9.844 9.844 0 01-1.513-5.26c.002-5.45 4.456-9.888 9.892-9.888 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.894 6.994c-.003 5.451-4.457 9.892-9.89 9.892zm5.43-7.403c-.3-.149-1.76-.868-2.032-.967-.272-.099-.47-.148-.669.15-.198.298-.768.967-.94 1.166-.174.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.298-.018-.459.13-.606.133-.133.298-.347.446-.52.149-.174.198-.298.297-.497.1-.2.05-.372-.025-.52-.075-.15-.668-1.612-.916-2.206-.24-.58-.486-.501-.668-.51-.172-.009-.371-.011-.57-.011-.198 0-.52.074-.792.372-.273.298-1.04 1.017-1.04 2.479 0 1.461 1.065 2.873 1.213 3.072.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/>
+    </svg>
+  </a>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
